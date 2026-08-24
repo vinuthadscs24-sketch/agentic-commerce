@@ -1,0 +1,52 @@
+[
+  {
+    "id": "P001",
+    "name": "Nike Air Zoom Pegasus 40",
+    "category": "running shoes",
+    "color": "black",
+    "brand": "Nike",
+    "price": 4999,
+    "stock": 12,
+    "rating": 4.8
+  },
+  {
+    "id": "P002",
+    "name": "Adidas Ultraboost Light",
+    "category": "running shoes",
+    "color": "black",
+    "brand": "Adidas",
+    "price": 4500,
+    "stock": 5,
+    "rating": 4.6
+  },
+  {
+    "id": "P003",
+    "name": "Puma Velocity Nitro 2",
+    "category": "running shoes",
+    "color": "red",
+    "brand": "Puma",
+    "price": 4299,
+    "stock": 8,
+    "rating": 4.4
+  },
+  {
+    "id": "P004",
+    "name": "Sony WH-1000XM5 Headphones",
+    "category": "headphones",
+    "color": "black",
+    "brand": "Sony",
+    "price": 29990,
+    "stock": 4,
+    "rating": 4.9
+  },
+  {
+    "id": "P005",
+    "name": "Decathlon Kalenji Run Cushion",
+    "category": "running shoes",
+    "color": "black",
+    "brand": "Kalenji",
+    "price": 1999,
+    "stock": 20,
+    "rating": 4.2
+  }
+]
